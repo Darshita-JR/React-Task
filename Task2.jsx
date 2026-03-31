@@ -16,8 +16,8 @@ const calculateBMI = (event) => {
     setBmi(bmiValue);
 
     if (bmiValue < 18.5) setCategory("Underweight");
-    else if (bmiValue < 24.9) setCategory("Normal weight");
-    else if (bmiValue < 29.9) setCategory("Overweight");
+    else if ((bmiValue >= 18.5) && (bmiValue <= 24.9)) setCategory("Normal weight");
+    else if ( (bmiValue > 24.9) && (bmiValue <= 29.9)) setCategory("Overweight");
     else setCategory("Obese");
  
     };
